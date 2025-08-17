@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/nguyenhuuduc64/english-check.git/static/css/main.f8987c8a.css",
+    "main.js": "/nguyenhuuduc64/english-check.git/static/js/main.3d423dfc.js",
+    "static/js/453.2ba06527.chunk.js": "/nguyenhuuduc64/english-check.git/static/js/453.2ba06527.chunk.js",
+    "index.html": "/nguyenhuuduc64/english-check.git/index.html",
+    "main.f8987c8a.css.map": "/nguyenhuuduc64/english-check.git/static/css/main.f8987c8a.css.map",
+    "main.3d423dfc.js.map": "/nguyenhuuduc64/english-check.git/static/js/main.3d423dfc.js.map",
+    "453.2ba06527.chunk.js.map": "/nguyenhuuduc64/english-check.git/static/js/453.2ba06527.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8987c8a.css",
+    "static/js/main.3d423dfc.js"
+  ]
+}
