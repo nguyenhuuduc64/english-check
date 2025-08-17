@@ -1,0 +1,37 @@
+.question {
+  margin-bottom: 20px;
+}
+
+.word {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2663ad;
+}
+
+.option {
+  display: flex;
+  &>p{
+    margin-right: 10px;
+  }
+  margin: 5px 0;
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  background-color: #f8f8f8;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.option.correct {
+  background-color: #90ee90;
+}
+
+.option.wrong {
+  background-color: #f08080;
+}
+
+.answer{
+    display: flex;
+}
